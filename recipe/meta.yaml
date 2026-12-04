@@ -1,6 +1,5 @@
 {% set name = "datajoint" %}
-{% set version = "2.3.6" %}
-{% set python_min = "3.10" %}
+{% set version = "2.3.7" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 00f7f9a9db144d806c8fbf6021c6103111dc444be96aa7b29ed600f53de3eee7
+  sha256: ee996b3ccffd7e7520350438213b391c71109e7dc0b3977b658642d0fe5f24e3
 
 build:
   noarch: python
@@ -26,15 +25,16 @@ requirements:
     - hatch-vcs
   run:
     - python >={{ python_min }},<3.16
-    - numpy
-    - packaging
-    - pymysql >=1.1.1
-    - deepdiff
-    - pyparsing
-    - pandas
-    - tqdm
-    - networkx
-    - pydot
+    - numpy >=1.22.4
+    - packaging >=22.0
+    - pymysql >=1.2.4
+    - cryptography
+    - deepdiff >=6.6.0
+    - pyparsing >=3.1.1
+    - pandas >=2.2.2
+    - tqdm >=4.66.3
+    - networkx >=3.0
+    - pydot >=3.0.0
     - fsspec >=2023.1.0
     - pydantic-settings >=2.0.0
     ## System Dependencies
