@@ -1,6 +1,5 @@
 {% set name = "datajoint" %}
 {% set version = "2.3.7" %}
-{% set python_min = "3.10" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: ee996b3ccffd7e7520350438213b391c7dc0b3977b658642d0fe5f24e3
+  sha256: ee996b3ccffd7e7520350438213b391c71109e7dc0b3977b658642d0fe5f24e3
 
 build:
   noarch: python
